@@ -78,7 +78,7 @@ h1 {
   padding: 12px;
   margin-bottom: 8px;
   background: #fafbfd;
-  border: 1px solid #e3e6ee;
+  border: 2px solid #e3e6ee;
   border-radius: 6px;
   cursor: pointer;
   transition: background 0.2s, opacity 0.2s;
