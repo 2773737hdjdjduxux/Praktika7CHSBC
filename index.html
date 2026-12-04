@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Список завдань</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Список завдань</h1>
+
+    <!-- Практична 2: форма створення нового завдання -->
+    <form id="task-form" class="task-form">
+      <input type="text" id="task-input" placeholder="Нове завдання..." required>
+      <select id="priority-select">
+        <option value="low">Низький</option>
+        <option value="medium" selected>Середній</option>
+        <option value="high">Високий</option>
+      </select>
+      <button type="submit">Додати</button>
+    </form>
+
+    <!-- Практична 1: лічильник -->
+    <p id="counter" class="counter"></p>
+
+    <ul id="task-list" class="task-list"></ul>
+
+    <button id="clear-done" class="clear-btn">Очистити виконані</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
